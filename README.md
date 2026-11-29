@@ -4,7 +4,7 @@ Geometry, one-dimensional source files and analysis code for a subject-specific 
 
 > Ho H, Bartlett A. *A subject-specific anatomical hydraulic-network model of intrahepatic bile flow, with an open biliary-tree geometry.* Medical Engineering & Physics (under review, manuscript MEP-100981).
 
-Release 1.1.0 corresponds to the revised manuscript.
+Release 1.1.0 corresponds to the revised manuscript and is archived on Zenodo: [doi:10.5281/zenodo.24640840](https://doi.org/10.5281/zenodo.24640840) (all versions: [doi:10.5281/zenodo.24640839](https://doi.org/10.5281/zenodo.24640839)).
 
 ## Contents
 
@@ -54,7 +54,7 @@ The S01 assets were first published in [`hwe001/hyu754.github.io`](https://githu
 
 ## Citation
 
-Please cite the paper above and this release (see `CITATION.cff`; the archived DOI is issued by Zenodo for each release).
+Please cite the paper above and this release (see `CITATION.cff`; DOI for all versions: 10.5281/zenodo.24640839).
 
 ## License
 

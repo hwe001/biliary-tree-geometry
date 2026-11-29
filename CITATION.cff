@@ -4,6 +4,7 @@ title: "Subject-specific biliary-tree geometry and hydraulic-network code"
 version: 1.1.0
 date-released: 2026-11-29
 license: MIT
+doi: 10.5281/zenodo.24640839
 repository-code: "https://github.com/hwe001/biliary-tree-geometry"
 authors:
   - family-names: Ho
