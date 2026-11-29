@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this geometry or code, please cite it as below."
+title: "Subject-specific biliary-tree geometry and hydraulic-network code"
+version: 1.1.0
+date-released: 2026-11-29
+license: MIT
+repository-code: "https://github.com/hwe001/biliary-tree-geometry"
+authors:
+  - family-names: Ho
+    given-names: Harvey
+    affiliation: "Rātā BioSim Lab, Auckland, New Zealand"
+  - family-names: Bartlett
+    given-names: Adam
+    affiliation: "Auckland City Hospital, Auckland, New Zealand"
+  - family-names: Jalu
+    given-names: Marvin
+keywords:
+  - biliary tree
+  - bile flow
+  - hydraulic network
+  - computational physiology

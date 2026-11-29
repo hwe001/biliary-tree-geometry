@@ -1,6 +1,6 @@
 {
   "resource_name": "subject-specific-biliary-tree-geometry",
-  "release": "1.0.0",
+  "release": "1.1.0",
   "source_repository": "https://github.com/hwe001/hyu754.github.io",
   "source_paths": [
     "models/S01_bile_1.json",
@@ -12,7 +12,7 @@
     "biliary_tree": {
       "file": "data/libzinc-json/S01_bile_1.json",
       "format": "LibZinc legacy JSON / Three.js-compatible geometry",
-      "role": "subject-specific biliary-tree geometry"
+      "role": "subject-specific biliary-tree surface mesh"
     },
     "liver_surface": {
       "file": "data/libzinc-json/S01_surface_1.json",
@@ -22,14 +22,21 @@
     "one_dimensional_source": {
       "node_file": "data/exnode-exelem/FLOW.exnode",
       "element_file": "data/exnode-exelem/FLOW.exelem",
-      "role": "original one-dimensional source representation"
+      "role": "one-dimensional cubic-Hermite network used by the hydraulic model",
+      "counts": {"nodes": 52, "elements": 51, "peripheral_endpoints": 14, "outlet_node": 8020},
+      "note": "kept as archived; the node file ends with the literal text '\\nGroup name: tree' and an empty node group"
+    },
+    "analysis_code": {
+      "directory": "code/",
+      "role": "network solver and analyses reproducing the tables and Figure 3 of the paper"
     }
   },
   "unit_status": {
-    "coordinates": "unresolved",
-    "radius": "unresolved",
-    "flow": "unresolved",
-    "speed": "unresolved"
+    "coordinates": "mm",
+    "radius": "mm (lumen radius of the opacified duct; 0.40 mm at 16 nodes is a reconstruction floor)",
+    "flow": "uL/min (identified from nodal conservation; total 312.043 uL/min)",
+    "speed": "mm/s (equals flow/(60*pi*r^2) at 51 of 52 nodes)",
+    "basis": "units identified from internal relations of the files; see the paper, Section 3.1"
   },
-  "physiological_interpretation": "not calibrated; geometry and topology resource only"
+  "physiological_interpretation": "geometry is subject-specific; the flow field is an imported boundary condition consistent in total with fasting bile output, not a measurement for this subject; no validation against measured biliary pressure or flow"
 }

@@ -1,0 +1,13 @@
+{
+  "title": "Subject-specific biliary-tree geometry and hydraulic-network code",
+  "upload_type": "software",
+  "description": "Geometry, one-dimensional cubic-Hermite source files (52 nodes, 51 elements, 14 peripheral endpoints) and Python analysis code for a subject-specific intrahepatic biliary tree, released with the paper 'A subject-specific anatomical hydraulic-network model of intrahepatic bile flow, with an open biliary-tree geometry' (Medical Engineering & Physics, under review, MEP-100981). Coordinates and radii are in mm, flow in uL/min and speed in mm/s. The code reproduces the tables and Figure 3 of the paper.",
+  "creators": [
+    {"name": "Ho, Harvey", "affiliation": "Rata BioSim Lab, Auckland, New Zealand"},
+    {"name": "Bartlett, Adam", "affiliation": "Auckland City Hospital, Auckland, New Zealand"},
+    {"name": "Jalu, Marvin"}
+  ],
+  "license": "MIT",
+  "keywords": ["biliary tree", "bile flow", "subject-specific anatomy", "Hagen-Poiseuille flow", "hydraulic network", "computational physiology"],
+  "version": "1.1.0"
+}
